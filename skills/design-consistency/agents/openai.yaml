@@ -1,0 +1,6 @@
+interface:
+  display_name: "Единообразие интерфейса"
+  short_description: "Сохраняет визуальную систему при создании и проверке UI"
+  default_prompt: "Используй $design-consistency, чтобы проверить и сохранить единообразие интерфейса относительно принятых визуальных правил."
+policy:
+  allow_implicit_invocation: true

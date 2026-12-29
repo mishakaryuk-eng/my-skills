@@ -1,0 +1,6 @@
+interface:
+  display_name: "Визуальная сдержанность"
+  short_description: "Убирает лишние линии, обводки и подписи в интерфейсе"
+  default_prompt: "Используй $design-restraint при создании и проверке интерфейса."
+policy:
+  allow_implicit_invocation: true
